@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background:
+    radial-gradient(circle at 15% 0%, rgba(45, 212, 191, 0.12), transparent 34rem),
+    radial-gradient(circle at 85% 8%, rgba(59, 130, 246, 0.12), transparent 32rem),
+    #090b10;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.28);
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  letter-spacing: 0;
+}
+
+input,
+select,
+textarea {
+  color-scheme: dark;
+}
